@@ -1,5 +1,5 @@
 # Welcome to Selenium Webdriver
-![](983927.png)
+
 
 ## Introduction
 
@@ -10,11 +10,9 @@ Selenium Webdriver is a collection of core java classes and interfaces. It is ju
 ## Webdriver  Interface Basic Methods
 
 
-**1.get() // Navigate web application URL without browser history.
-
-2.navigate().to // Navigate web application URl with browser history.
-
-3.navigate().back() // Back to previous we page
+1. get() // Navigate web application URL without browser history.
+1. navigate().to // Navigate web application URl with browser history.
+1. navigate().back() // Back to previous we page
 
 4.navigate().forward() // It's comes to the actual page URL
 
