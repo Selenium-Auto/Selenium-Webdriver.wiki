@@ -1,6 +1,5 @@
 # Welcome to Selenium Webdriver
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=2ahUKEwjn3Ie1z_rkAhWDuY8KHXSCCKYQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.javatpoint.com%2Fselenium-tutorial&psig=AOvVaw1V303D6dih-Pqq4u32GeRX&ust=1570004161369674)
-
+![](983927.png)
 
 ## Introduction
 
